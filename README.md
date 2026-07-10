@@ -35,3 +35,5 @@ Abra `http://localhost:4173` en el navegador.
 ## Seguridad
 
 El repositorio no necesita contraseñas ni tokens personales dentro del código. El despliegue utiliza el `GITHUB_TOKEN` temporal y los permisos mínimos definidos en el workflow.
+
+## Práctica de CI/CD - Evidencia del Estudiante 2
